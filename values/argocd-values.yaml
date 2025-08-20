@@ -1,0 +1,4 @@
+---
+configs:
+  params:
+    service.insecure: true
